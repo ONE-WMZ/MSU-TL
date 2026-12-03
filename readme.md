@@ -1,9 +1,9 @@
 
-## MSU-TL
+# MSU-TL
 
 <div align="left">
   <a href="https://www.sciencedirect.com/science/article/pii/S1746809426020185">
-    <img src="https://img.shields.io/badge/-Paper-blue" height="20">
+    <img src="https://img.shields.io/badge/-Paper-blue" height="30">
   </a>
 </div>
 
