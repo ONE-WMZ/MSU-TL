@@ -1,11 +1,12 @@
 # MSU-TL:
 
-## Paper:
-https://www.sciencedirect.com/science/article/pii/S1746809426020185
+<div align="center">
+https://img.shields.io/badge/Paper-ScienceDirect-blue?logo=elsevier&logoColor=white
+</div>
 
 
 ## Environmental:
-~~~
+~~~text
 python == 3.10
 --------------------
 torch == 2.5.1
@@ -26,6 +27,7 @@ tqdm == 4.67.1
 
 
 ## Cite:
+~~~bibtex
 @article{WEN2027111460,
 title = {MSU-TL: U-net-driven EEG epilepsy detection under mask self-supervised and transfer learning paradigms},
 journal = {Biomedical Signal Processing and Control},
@@ -37,3 +39,4 @@ doi = {https://doi.org/10.1016/j.bspc.2026.111460},
 url = {https://www.sciencedirect.com/science/article/pii/S1746809426020185},
 author = {Mingzhen Wen and Hailing Wang and Jinghao Liu and Jizhen Luo and Lei Meng and Wei Sun},
 }
+~~~
