@@ -23,3 +23,17 @@ tqdm == 4.67.1
 3. run **data_get_\generate_.py** to get data ;
 4. run **Flod_.py**  or **Pre_Down.py**.
 
+
+
+## Cite:
+@article{WEN2027111460,
+title = {MSU-TL: U-net-driven EEG epilepsy detection under mask self-supervised and transfer learning paradigms},
+journal = {Biomedical Signal Processing and Control},
+volume = {129},
+pages = {111460},
+year = {2027},
+issn = {1746-8094},
+doi = {https://doi.org/10.1016/j.bspc.2026.111460},
+url = {https://www.sciencedirect.com/science/article/pii/S1746809426020185},
+author = {Mingzhen Wen and Hailing Wang and Jinghao Liu and Jizhen Luo and Lei Meng and Wei Sun},
+}
