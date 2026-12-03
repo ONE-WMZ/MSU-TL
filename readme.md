@@ -1,5 +1,8 @@
 # MSU-TL:
 
+## Paper:
+https://www.sciencedirect.com/science/article/pii/S1746809426020185
+
 ---
 ## Environmental:
 ~~~
