@@ -1,13 +1,14 @@
-# MSU-TL:
+
+## MSU-TL
 
 <div align="center">
   <a href="https://www.sciencedirect.com/science/article/pii/S1746809426020185">
-    <img src="https://img.shields.io/badge/-Paper-blue?logo=elsevier&logoColor=white" height="20">
+    <img src="https://img.shields.io/badge/-Paper-blue" height="20">
   </a>
 </div>
 
 
-## Environmental:
+### Environmental:
 ~~~text
 python == 3.10
 --------------------
@@ -20,7 +21,7 @@ tqdm == 4.67.1
 ~~~
 
 
-## Reproduce:
+### Reproduce:
 1. set up the environment ;
 2. **seizure_info.csv**: get from the raw description file ;
 3. run **data_get_\generate_.py** to get data ;
@@ -28,7 +29,7 @@ tqdm == 4.67.1
 
 
 
-## Cite:
+### Cite:
 ~~~bibtex
 @article{WEN2027111460,
 title = {MSU-TL: U-net-driven EEG epilepsy detection under mask self-supervised and transfer learning paradigms},
